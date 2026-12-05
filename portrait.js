@@ -10,11 +10,10 @@
 window.PORTRAIT_SETTINGS = {
   // Eye centres and sizes, used for blinking and eyes that follow the cursor.
   eyes: [
-    { x: 0.40, y: 0.36, w: 0.07, h: 0.04 },
-    { x: 0.56, y: 0.36, w: 0.07, h: 0.04 }
+    {x: 0.505, y: 0.413, w: 0.133, h: 0.042},
+    {x: 0.801, y: 0.46, w: 0.133, h: 0.042}
   ],
-  // Rough face oval (centre and half-size). Dark areas outside it are treated as hair.
-  face: { x: 0.48, y: 0.45, w: 0.16, h: 0.28 },
+  face: {x: 0.653, y: 0.511, w: 0.295, h: 0.247},
   // Which way the wind blows the hair: x 1 = to the right, -1 = to the left; y -0.2 = slightly up.
   wind: { x: 1, y: -0.2 },
   // Optional: dark clothing areas (polygons) so they breathe instead of blowing like hair.
