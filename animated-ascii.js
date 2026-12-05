@@ -676,8 +676,6 @@
       const base = window.PORTRAIT_SETTINGS || {};
       load(reader.result, { face: base.face || { x: 0.5, y: 0.42, w: 0.18, h: 0.28 }, wind: base.wind });
       if (welcome) welcome.hidden = true;
-      showToast("Photo loaded. Press <b>C</b> and click your eyes and chin to switch on blinking and eye-tracking.");
-      setTimeout(() => { if (!calib) showToast(""); }, 8000);
     };
     reader.readAsDataURL(file);
   }
